@@ -1,6 +1,7 @@
--- Write your PostgreSQL query statement below
-SELECT eu.unique_id, e.name
-FROM 
-Employees as e
-LEFT JOIN EmployeeUNI as eu
-ON e.id=eu.id
+# Write your MySQL query statement below
+SELECT b.unique_id,a.name
+FROM Employees as a
+LEFT JOIN
+EmployeeUNI as b
+ON
+a.id=b.id
